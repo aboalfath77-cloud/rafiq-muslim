@@ -89,7 +89,25 @@ footer strong{color:#f0d99c}
 nav a{font-size:12px;padding:6px}
 .card{padding:16px}.dhikr{font-size:21px}
 }
-</style>
+.surah-grid{
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:10px;
+}
+.surah-link{
+display:block;
+text-align:center;
+text-decoration:none;
+background:#fffdf9;
+border:1px solid #d6b46a;
+border-radius:10px;
+padding:10px 5px;
+color:#101c35;
+font-size:14px;
+}
+.surah-link:hover{
+background:#f0d99c;
+}</style>
 </head>
 <body>
 
@@ -106,6 +124,7 @@ nav a{font-size:12px;padding:6px}
 <a href="#tasbih">المسبحة</a>
 <a href="#morning">أذكار الصباح</a>
 <a href="#evening">أذكار المساء</a>
+<a href="#quran">القرآن الكريم</a>
 <a href="#dua">الأدعية</a>
 </nav>
 
@@ -147,7 +166,11 @@ nav a{font-size:12px;padding:6px}
 <div class="adhkar-list" id="eveningList"></div>
 </section>
 
-<section class="card" id="dua">
+<section class="card" id="dua"> <section class="card" id="quran">
+<h2>📖 القرآن الكريم</h2>
+<p class="small">اختر السورة التي تريد قراءتها</p>
+<div class="surah-grid" id="surahList"></div>
+</section>
 <h2>🤲 دعاء اليوم</h2>
 <p class="dua">اللهم أعنّا على ذكرك وشكرك وحسن عبادتك، واغفر لنا وارحمنا، واجعل قلوبنا مطمئنة بذكرك.</p>
 </section>
@@ -164,7 +187,43 @@ nav a{font-size:12px;padding:6px}
 <p>© 2026 جميع الحقوق محفوظة</p>
 </footer>
 
-<script>
+const surahs = [
+"الفاتحة","البقرة","آل عمران","النساء","المائدة",
+"الأنعام","الأعراف","الأنفال","التوبة","يونس",
+"هود","يوسف","الرعد","إبراهيم","الحجر",
+"النحل","الإسراء","الكهف","مريم","طه",
+"الأنبياء","الحج","المؤمنون","النور","الفرقان",
+"الشعراء","النمل","القصص","العنكبوت","الروم",
+"لقمان","السجدة","الأحزاب","سبأ","فاطر",
+"يس","الصافات","ص","الزمر","غافر",
+"فصلت","الشورى","الزخرف","الدخان","الجاثية",
+"الأحقاف","محمد","الفتح","الحجرات","ق",
+"الذاريات","الطور","النجم","القمر","الرحمن",
+"الواقعة","الحديد","المجادلة","الحشر","الممتحنة",
+"الصف","الجمعة","المنافقون","التغابن","الطلاق",
+"التحريم","الملك","القلم","الحاقة","المعارج",
+"نوح","الجن","المزمل","المدثر","القيامة",
+"الإنسان","المرسلات","النبأ","النازعات","عبس",
+"التكوير","الانفطار","المطففين","الانشقاق","البروج",
+"الطارق","الأعلى","الغاشية","الفجر","البلد",
+"الشمس","الليل","الضحى","الشرح","التين",
+"العلق","القدر","البينة","الزلزلة","العاديات",
+"القارعة","التكاثر","العصر","الهمزة","الفيل",
+"قريش","الماعون","الكوثر","الكافرون","النصر",
+"المسد","الإخلاص","الفلق","الناس"
+];
+
+const list = document.getElementById("surahList");
+
+surahs.forEach((name, index) => {
+  const link = document.createElement("a");
+  link.className = "surah-link";
+  link.href = "https://quran.com/" + (index + 1);
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+  link.textContent = (index + 1) + " - " + name;
+  list.appendChild(link);
+});<script>
 const adhkar=[
 "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
 "أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ",
