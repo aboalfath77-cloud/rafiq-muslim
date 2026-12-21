@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رفيق المسلم</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f3f7f3;
+ color:#24382d;
+}
+header{
+ background:#145c43;
+ color:white;
+ padding:28px 20px;
+ border-radius:0 0 25px 25px;
+}
+header h1{margin:0 0 10px;font-size:27px}
+header p{margin:0;color:#d9eee2}
+main{padding:18px;max-width:650px;margin:auto}
+.card{
+ background:white;
+ padding:20px;
+ border-radius:18px;
+ margin-bottom:16px;
+ box-shadow:0 3px 12px #0000000c;
+}
+h2{font-size:19px;color:#176044}
+.dhikr{
+ font-size:23px;
+ line-height:1.9;
+ text-align:center;
+ margin:20px 0;
+}
+button{
+ border:0;
+ background:#176044;
+ color:white;
+ padding:13px 22px;
+ border-radius:12px;
+ font-size:16px;
+ cursor:pointer;
+}
+button:active{transform:scale(.97)}
+.counter{
+ font-size:45px;
+ text-align:center;
+ margin:15px;
+ color:#176044;
+}
+.center{text-align:center}
+.small{color:#777;font-size:14px}
+nav{
+ display:flex;
+ justify-content:space-around;
+ background:white;
+ padding:15px 5px;
+ position:sticky;
+ bottom:0;
+ box-shadow:0 -3px 12px #0001;
+}
+nav a{color:#176044;text-decoration:none;font-size:14px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🌿 رفيق المسلم</h1>
+<p>رفيقك اليومي للذكر والطمأنينة</p>
+</header>
+
+<main>
+
+<div class="card center">
+<h2>السلام عليكم ورحمة الله وبركاته</h2>
+<p>اجعل لسانك رطباً بذكر الله</p>
+</div>
+
+<div class="card">
+<h2>📿 ذكر اليوم</h2>
+<div class="dhikr" id="dhikr">
+سُبْحَانَ اللَّهِ وَبِحَمْدِهِ
+</div>
+<div class="center">
+<button onclick="nextDhikr()">ذكر آخر</button>
+</div>
+</div>
+
+<div class="card center">
+<h2>📿 المسبحة الإلكترونية</h2>
+<div class="counter" id="count">0</div>
+<button onclick="increment()">تسبيح</button>
+<button onclick="reset()" style="background:#888">تصفير</button>
+<p class="small">سبحان الله، والحمد لله، ولا إله إلا الله، والله أكبر</p>
+</div>
+
+<div class="card">
+<h2>🤲 دعاء اليوم</h2>
+<p class="dhikr">
+اللهم أعني على ذكرك وشكرك وحسن عبادتك.
+</p>
+</div>
+
+<div class="card">
+<h2>✨ تذكير</h2>
+<p>لا تنسَ الصلاة على النبي ﷺ.</p>
+</div>
+
+</main>
+
+<nav>
+<a href="#">🏠 الرئيسية</a>
+<a href="#dhikr">📿 الأذكار</a>
+<a href="#count">🤲 التسبيح</a>
+</nav>
+
+<script>
+let count=0;
+function increment(){
+ count++;
+ document.getElementById("count").innerText=count;
+}
+function reset(){
+ count=0;
+ document.getElementById("count").innerText=count;
+}
+const adhkar=[
+"سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+"أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ",
+"لَا إِلَهَ إِلَّا اللَّهُ",
+"اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ",
+"سُبْحَانَ اللَّهِ الْعَظِيمِ"
+];
+let index=0;
+function nextDhikr(){
+ index=(index+1)%adhkar.length;
+ document.getElementById("dhikr").innerText=adhkar[index];
+}
+</script>
+
+</body>
+</html>
