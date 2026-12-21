@@ -4,143 +4,255 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>رفيق المسلم</title>
+<meta name="theme-color" content="#101c35">
+<meta name="description" content="رفيق المسلم، مساحة يومية للذكر والطمأنينة والأدعية الإسلامية.">
+<title>رفيق المسلم | رفيقك إلى الطمأنينة</title>
 <style>
+:root{
+  --navy:#101c35;
+  --navy2:#192b4b;
+  --gold:#d6b46a;
+  --gold-light:#f0d99c;
+  --cream:#f7f5ef;
+  --white:#fff;
+  --text:#26334a;
+  --muted:#7d8796;
+}
 *{box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{
- margin:0;
- font-family:Arial,sans-serif;
- background:#f3f7f3;
- color:#24382d;
+  margin:0;
+  font-family:Tahoma,Arial,sans-serif;
+  background:var(--cream);
+  color:var(--text);
+  line-height:1.9;
 }
 header{
- background:#145c43;
- color:white;
- padding:28px 20px;
- border-radius:0 0 25px 25px;
+  background:linear-gradient(135deg,#101c35,#20395d);
+  color:white;
+  padding:25px 18px 38px;
+  text-align:center;
+  border-bottom:3px solid var(--gold);
 }
-header h1{margin:0 0 10px;font-size:27px}
-header p{margin:0;color:#d9eee2}
-main{padding:18px;max-width:650px;margin:auto}
+.logo{
+  font-size:31px;
+  font-weight:bold;
+  color:var(--gold-light);
+  margin:0;
+}
+.subtitle{color:#e4e8ef;margin:5px 0 0;font-size:14px}
+.ornament{color:var(--gold);font-size:20px;margin-top:8px}
+nav{
+  background:var(--navy);
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:8px;
+  padding:10px;
+  position:sticky;
+  top:0;
+  z-index:10;
+  box-shadow:0 4px 15px #0002;
+}
+nav a{
+  color:#fff;
+  text-decoration:none;
+  font-size:13px;
+  padding:7px 12px;
+  border-radius:20px;
+}
+nav a:hover{background:#ffffff20;color:var(--gold-light)}
+main{max-width:760px;margin:auto;padding:22px 15px 35px}
+.welcome{
+  text-align:center;
+  padding:22px 12px;
+  margin-bottom:18px;
+}
+.welcome h2{color:var(--navy);margin:0 0 7px;font-size:22px}
+.welcome p{color:var(--muted);margin:0}
 .card{
- background:white;
- padding:20px;
- border-radius:18px;
- margin-bottom:16px;
- box-shadow:0 3px 12px #0000000c;
+  background:var(--white);
+  border:1px solid #e9e3d6;
+  border-radius:17px;
+  padding:21px;
+  margin-bottom:18px;
+  box-shadow:0 5px 18px #17233b0a;
 }
-h2{font-size:19px;color:#176044}
+.card h2{
+  color:var(--navy);
+  font-size:19px;
+  margin:0 0 14px;
+  padding-bottom:10px;
+  border-bottom:1px solid #eee7d9;
+}
+.gold{color:#ad873b}
 .dhikr{
- font-size:23px;
- line-height:1.9;
- text-align:center;
- margin:20px 0;
-}
-button{
- border:0;
- background:#176044;
- color:white;
- padding:13px 22px;
- border-radius:12px;
- font-size:16px;
- cursor:pointer;
-}
-button:active{transform:scale(.97)}
-.counter{
- font-size:45px;
- text-align:center;
- margin:15px;
- color:#176044;
+  font-size:25px;
+  line-height:2;
+  text-align:center;
+  color:var(--navy);
+  padding:15px 5px;
 }
 .center{text-align:center}
-.small{color:#777;font-size:14px}
-nav{
- display:flex;
- justify-content:space-around;
- background:white;
- padding:15px 5px;
- position:sticky;
- bottom:0;
- box-shadow:0 -3px 12px #0001;
+button{
+  background:var(--navy);
+  color:white;
+  border:1px solid var(--gold);
+  padding:11px 21px;
+  border-radius:10px;
+  font-size:15px;
+  font-family:inherit;
+  cursor:pointer;
+  margin:4px;
 }
-nav a{color:#176044;text-decoration:none;font-size:14px}
+button:hover{background:var(--navy2)}
+button.gold-btn{background:#b18c49;color:#fff}
+button.light-btn{background:#edf0f5;color:var(--navy);border-color:#d9dfeb}
+.counter{
+  font-size:54px;
+  color:var(--navy);
+  font-weight:bold;
+  margin:5px;
+  direction:ltr;
+}
+.small{font-size:13px;color:var(--muted)}
+.dua{
+  font-size:21px;
+  line-height:2;
+  text-align:center;
+  color:var(--navy);
+}
+.dhikr-item{
+  padding:14px 5px;
+  border-bottom:1px solid #eee;
+  font-size:19px;
+  color:var(--navy);
+}
+.dhikr-item:last-child{border:0}
+footer{
+  background:var(--navy);
+  color:#e6e8ed;
+  text-align:center;
+  padding:25px 15px;
+  border-top:3px solid var(--gold);
+  font-size:13px;
+}
+footer strong{color:var(--gold-light)}
+@media(max-width:480px){
+  .logo{font-size:27px}
+  nav{gap:2px}
+  nav a{padding:6px 8px;font-size:12px}
+  .card{padding:17px}
+  .dhikr{font-size:22px}
+}
 </style>
 </head>
 <body>
 
 <header>
-<h1>🌿 رفيق المسلم</h1>
-<p>رفيقك اليومي للذكر والطمأنينة</p>
+  <p class="ornament">۞ ✦ ۞</p>
+  <h1 class="logo">رفيق المسلم</h1>
+  <p class="subtitle">رفيقك اليومي للذكر والطمأنينة</p>
+  <p class="ornament">﴿ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ ﴾</p>
 </header>
 
-<main>
-
-<div class="card center">
-<h2>السلام عليكم ورحمة الله وبركاته</h2>
-<p>اجعل لسانك رطباً بذكر الله</p>
-</div>
-
-<div class="card">
-<h2>📿 ذكر اليوم</h2>
-<div class="dhikr" id="dhikr">
-سُبْحَانَ اللَّهِ وَبِحَمْدِهِ
-</div>
-<div class="center">
-<button onclick="nextDhikr()">ذكر آخر</button>
-</div>
-</div>
-
-<div class="card center">
-<h2>📿 المسبحة الإلكترونية</h2>
-<div class="counter" id="count">0</div>
-<button onclick="increment()">تسبيح</button>
-<button onclick="reset()" style="background:#888">تصفير</button>
-<p class="small">سبحان الله، والحمد لله، ولا إله إلا الله، والله أكبر</p>
-</div>
-
-<div class="card">
-<h2>🤲 دعاء اليوم</h2>
-<p class="dhikr">
-اللهم أعني على ذكرك وشكرك وحسن عبادتك.
-</p>
-</div>
-
-<div class="card">
-<h2>✨ تذكير</h2>
-<p>لا تنسَ الصلاة على النبي ﷺ.</p>
-</div>
-
-</main>
-
 <nav>
-<a href="#">🏠 الرئيسية</a>
-<a href="#dhikr">📿 الأذكار</a>
-<a href="#count">🤲 التسبيح</a>
+  <a href="#home">الرئيسية</a>
+  <a href="#daily">ذكر اليوم</a>
+  <a href="#tasbih">المسبحة</a>
+  <a href="#morning">أذكار الصباح</a>
+  <a href="#evening">أذكار المساء</a>
+  <a href="#dua">الأدعية</a>
 </nav>
 
+<main>
+<section class="welcome" id="home">
+  <h2>أهلاً بك في رفيق المسلم</h2>
+  <p>اجعل ذكر الله نور يومك وراحة قلبك.</p>
+</section>
+
+<section class="card center" id="daily">
+  <h2>✦ ذكر اليوم ✦</h2>
+  <div class="dhikr" id="dailyDhikr">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ</div>
+  <button class="gold-btn" onclick="nextDhikr()">ذكر آخر</button>
+</section>
+
+<section class="card center" id="tasbih">
+  <h2>✦ المسبحة الإلكترونية ✦</h2>
+  <p class="small">اضغط على زر التسبيح لزيادة العدّاد</p>
+  <div class="counter" id="count">0</div>
+  <button onclick="increment()">سبّح الآن</button>
+  <button class="light-btn" onclick="resetCount()">تصفير</button>
+  <p class="small">يُحفظ العدد على جهازك عند إغلاق الصفحة.</p>
+</section>
+
+<section class="card" id="morning">
+  <h2>☀️ أذكار الصباح</h2>
+  <div class="dhikr-item">أصبحنا وأصبح الملك لله، والحمد لله.</div>
+  <div class="dhikr-item">رضيت بالله رباً، وبالإسلام ديناً، وبمحمد ﷺ نبياً.</div>
+  <div class="dhikr-item">سبحان الله وبحمده.</div>
+  <div class="dhikr-item">أستغفر الله وأتوب إليه.</div>
+  <div class="dhikr-item">اللهم بك أصبحنا وبك أمسينا وبك نحيا وبك نموت وإليك النشور.</div>
+  <p class="small">هذه مجموعة مختصرة، ويُستحب الرجوع إلى مصدر موثوق للأذكار بأعدادها وفضائلها.</p>
+</section>
+
+<section class="card" id="evening">
+  <h2>🌙 أذكار المساء</h2>
+  <div class="dhikr-item">أمسينا وأمسى الملك لله، والحمد لله.</div>
+  <div class="dhikr-item">رضيت بالله رباً، وبالإسلام ديناً، وبمحمد ﷺ نبياً.</div>
+  <div class="dhikr-item">سبحان الله وبحمده.</div>
+  <div class="dhikr-item">أستغفر الله وأتوب إليه.</div>
+  <div class="dhikr-item">اللهم بك أمسينا وبك أصبحنا وبك نحيا وبك نموت وإليك المصير.</div>
+  <p class="small">هذه مجموعة مختصرة، ويُستحب الرجوع إلى مصدر موثوق للأذكار بأعدادها وفضائلها.</p>
+</section>
+
+<section class="card" id="dua">
+  <h2>🤲 دعاء اليوم</h2>
+  <p class="dua">اللهم أعنّا على ذكرك وشكرك وحسن عبادتك، واغفر لنا وارحمنا، واجعل قلوبنا مطمئنة بذكرك.</p>
+</section>
+
+<section class="card center">
+  <h2>الصلاة على النبي ﷺ</h2>
+  <p class="dua">اللهم صلِّ وسلم وبارك على نبينا محمد.</p>
+</section>
+</main>
+
+<footer>
+  <strong>رفيق المسلم</strong>
+  <p>نسأل الله أن يجعل هذا العمل خالصاً لوجهه الكريم.</p>
+  <p>© 2026 جميع الحقوق محفوظة</p>
+</footer>
+
 <script>
-let count=0;
-function increment(){
- count++;
- document.getElementById("count").innerText=count;
-}
-function reset(){
- count=0;
- document.getElementById("count").innerText=count;
-}
 const adhkar=[
 "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
 "أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ",
 "لَا إِلَهَ إِلَّا اللَّهُ",
 "اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ",
-"سُبْحَانَ اللَّهِ الْعَظِيمِ"
+"سُبْحَانَ اللَّهِ الْعَظِيمِ",
+"الْحَمْدُ لِلَّهِ",
+"اللَّهُ أَكْبَرُ"
 ];
 let index=0;
 function nextDhikr(){
- index=(index+1)%adhkar.length;
- document.getElementById("dhikr").innerText=adhkar[index];
+  index=(index+1)%adhkar.length;
+  document.getElementById("dailyDhikr").textContent=adhkar[index];
 }
+let count=Number(localStorage.getItem("rafiqCount")||0);
+function showCount(){
+  document.getElementById("count").textContent=count;
+}
+function increment(){
+  count++;
+  localStorage.setItem("rafiqCount",count);
+  showCount();
+}
+function resetCount(){
+  count=0;
+  localStorage.setItem("rafiqCount",count);
+  showCount();
+}
+showCount();
 </script>
-
 </body>
 </html>
